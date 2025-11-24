@@ -34,7 +34,7 @@ This project includes:
 
 ## 📦 1. Clone the Repository
 ```bash
-git clone https://github.com/Satish20102003/smart-medical-system.git
+git clone https://github.com/amatherohit18/Smart-medical-tracker.git
 cd smart-medical-system
 ```
 
@@ -251,4 +251,4 @@ Pull requests are welcome! For major changes, please open an issue first.
 MIT License
 
 ---
-Made with ❤️ by Satish
+Made with ❤️ by Rohit
